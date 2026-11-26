@@ -30,3 +30,8 @@ Hero 支援 iPhone／Duo 切換，預設 Duo；展開動畫有限次播放，可
 assets/demo/ 的 memories、footprints、cover 是 App 專案實際截圖；Fuji、Rail、Shrine 取自該專案既有的使用者旅行素材。
 Duo 裝置展開與自由編排使用網頁程式動畫示意，非實機操作影片。可展開的 Duo 編輯工具圖為 App 模擬器截圖。
 條款與隱私政策本次未更動。
+
+
+## 中英文版本
+
+繁體中文頁面位於網站根目錄；完整英文版位於 `en/`，包含首頁、Pro、FAQ、使用條款與隱私政策。Header 的地球選單可切換同一頁的語言並保留段落位置。兩個語言版本共用圖片、樣式與 App Store 下載連結；App 截圖保持原始真實介面。部署時請一併保留 `en/`、`language.css` 與 `language.js`。
